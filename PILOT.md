@@ -1,0 +1,2 @@
+# UOS AI BRIDGE 86 — free Android connectivity pilot
+Authenticated synthetic TEST replies only. No external AI calls, no notebook or camera uploads, no persistence. Configure the SHA-256 digest of a cryptographically random 43-character base64url device token in the Render environment variable DUO_DEVICE_SHA256. Never commit a device code or API key. Health: /v1/health. Run: python free_launch.py. Render plan free, Singapore region. This pilot is not a production security audit or connection to existing ChatGPT conversations or Dots.
