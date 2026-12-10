@@ -10,4 +10,4 @@ services:
     healthCheckPath: /v1/health
     envVars:
       - key: DUO_DEVICE_SHA256
-        value: cdd4f4a896fda6d14ed42b2c0a7fa094049ef0a2865ab2fb983129cbb3648e96
+        sync: false
